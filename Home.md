@@ -4,13 +4,6 @@ Welcome to the SNEngine documentation. This visual novel engine is built on Unit
 
 ## Main Architecture
 The SNEngine follows a modular architecture with service-oriented design patterns.
-
-### Core Components
-- [[Architecture|Architecture Overview]] - High-level overview of the SNEngine architecture
-- [[Services|Service System]] - Documentation on the service container and service management
-- [[Node System|Node System]] - Information about the visual scripting node system
-- [[Novel Game|NovelGame Core]] - Details about the main NovelGame class and singleton pattern
-
 ## Categories
 
 ### [[Architecture|Main]]
