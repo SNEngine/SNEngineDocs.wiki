@@ -1,4 +1,4 @@
-## What is TextParser?
+## What is Text Parser?
 
 Text Parser is a feature in the SNEngine that allows you to insert dynamic information into your game's text. Think of it as a smart find-and-replace tool that automatically fills in information while your game is running.
 
@@ -13,7 +13,7 @@ When the game encounters special codes in your text, TextParser automatically re
 ### Character Names
 - **Code**: `[Character=playerName]`
 - **What it does**: Replaces this code with the actual name of a character
-- **Example**: If you write "Hello [Character=playerName]!", it might appear as "Hello Alice!" in the game
+- **Example**: If you write "Hello [Character=Alice]!", it might appear as "Hello Alice!" in the game
 
 ### Game Variables
 - **Code**: `[Property=variableName]`
@@ -47,7 +47,7 @@ This will show the player's custom name instead of a generic term.
 
 ## How it connects to dialogue boxes
 
-When you create dialogue in your game, the system automatically processes any TextParser codes it finds. So when a character speaks, their words are checked for these special codes and replaced with the appropriate values before being displayed to the player.
+When you create dialogue in your game, the system automatically processes any Text Parser codes it finds. So when a character speaks, their words are checked for these special codes and replaced with the appropriate values before being displayed to the player.
 
 ## Benefits for game creators
 
