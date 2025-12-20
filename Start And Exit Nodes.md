@@ -15,9 +15,7 @@ Start and Exit Nodes are special nodes in SNEngine that control the beginning an
 ### How to Use the Start Node
 
 **Create the Graph**: When you create a new dialogue graph using the Dialogue Manager
-
 ![](Pasted%20image%2020251220170143.png)
-
 **Designate Start Point**: Connect your story flow to indicate where this segment begins
 
 ![](images/Pasted%20image%2020251220170312.png)
@@ -67,7 +65,7 @@ Start and Exit Nodes are special nodes in SNEngine that control the beginning an
 
 ## Jump To Dialogue Node (For Graph-to-Graph Transitions)
 
-**Important Note**: If you want to transition from one graph to another (rather than returning to the main menu), use the **JumpToDialogueNode** instead of the Exit Node. The JumpToDialogueNode allows you to:
+**Important Note**: If you want to transition from one graph to another (rather than returning to the main menu), use the **Jump To Dialogue Node** instead of the Exit Node. The Jump To Dialogue Node allows you to:
 - End the current graph
 - Immediately start a different graph
 - Continue the story without returning to the main menu
@@ -95,8 +93,7 @@ Use **Jump To Dialogue Node** when you want to continue the story in a different
 
 ## Practical Applications
 
-### Main Story Ending
-- One Start Node begins the main story
+### Main Story Endingy
 - Exit Node at the end returns players to the main menu
 - Complete story experience with definitive ending
 
@@ -106,7 +103,6 @@ Use **Jump To Dialogue Node** when you want to continue the story in a different
 - Players can select other stories from the menu
 
 ### Epilogue or Bonus Content
-- Start Node begins bonus content
 - Exit Node returns to menu after completion
 - Optional content that ends definitively
 
@@ -121,7 +117,7 @@ Use **Jump To Dialogue Node** when you want to continue the story in a different
 ### For Exit Node
 - Use only when you want to return to the main menu
 - Reserve for definitive story endings
-- Consider if JumpToDialogueNode might be more appropriate for graph-to-graph transitions
+- Consider if Jump To Dialogue Node might be more appropriate for graph-to-graph transitions
 - Test that it properly returns to the main menu
 
 ## Troubleshooting Common Issues
