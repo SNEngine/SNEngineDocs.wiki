@@ -110,6 +110,7 @@
 2. **Add a PlaySoundNode**: Drag it into your visual script
 
 ![](images/Pasted%20image%2020251220162400.png)
+ 
  **Assign your audio**: Click on the node and select your sound file
 
 ![](images/Pasted%20image%2020251220162422.png)
