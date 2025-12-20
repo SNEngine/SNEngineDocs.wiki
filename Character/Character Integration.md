@@ -1,8 +1,6 @@
-# Characters in Dialogue: Bringing Your Story People to Life
-
 ## Character Integration Overview
 
-In the SNEngine dialogue system, characters are more than just names - they're the personalities that bring your story to life. Each character has unique attributes that make them distinct and memorable to players.
+In the SNEngine dialogue system, characters are more than just names - they're the personalities that bring your story to life. Each character has unique attributes that make them distinct and memorable to players. You can create and manage characters using the Character Creator Window.
 
 ## Character Components
 
@@ -10,13 +8,16 @@ In the SNEngine dialogue system, characters are more than just names - they're t
 - **Name**: The character's identity displayed in dialogue
 - **Color**: Unique color that appears with their name to identify speakers
 - **Description**: Background information about the character
-- **Emotions**: Different facial expressions and emotional states
+- **Emotions**: Different facial expressions and emotional states (sprites for different moods)
 
-### Character Creation
-- **Asset System**: Characters are created as separate assets in your project
-- **Easy Setup**: Simple form to fill in character details
-- **Visual Design**: Character assets can include sprites and visual elements
-- **Organization**: Keep all character information in one place
+### Character Creation with Character Creator Window
+1. **Open the Character Creator**: Go to the menu `SNEngine → Character Creator`
+2. **Choose Creation Mode**: The window has three modes:
+   - **Create New**: Make a completely new character
+   - **Edit Existing**: Modify an already created character
+   - **Import Folder**: Create a character from a folder of sprites
+3. **Fill in Character Details**: Enter name, color, and description
+4. **Add Emotions**: Define different emotional states with associated sprites
 
 ## Using Characters in Dialogue
 
@@ -40,11 +41,11 @@ In the SNEngine dialogue system, characters are more than just names - they're t
 - **Story Enhancement**: Emotions support the narrative and character development
 - **Easy Access**: Select appropriate emotion for each dialogue moment
 
-### Expression Management
-- **Predefined Options**: Set up emotions during character creation
-- **In-Story Changes**: Change character expressions during conversations
-- **Visual Impact**: Emotions add visual interest and narrative depth
-- **Consistency**: Maintain character appearance standards
+### Managing Emotions with the Character Creator
+- **Emotion Preview**: The Character Creator window shows a preview of each emotion
+- **Sprite Assignment**: Assign different sprites to each emotional state
+- **Organized Workflow**: Create all emotions for a character in one place
+- **Visual Feedback**: See how character expressions will look in-game
 
 ## Multi-Character Conversations
 
@@ -102,6 +103,12 @@ In the SNEngine dialogue system, characters are more than just names - they're t
 
 ## Character Management Tips
 
+### Using the Character Creator Window
+- **Centralized Management**: All character creation and editing in one place
+- **Preview Functionality**: See how characters will look before using them
+- **Batch Operations**: Create multiple emotions for a character at once
+- **Folder Import**: Import multiple sprites at once to create emotion sets
+
 ### Organization
 - Create all characters before starting major dialogue work
 - Keep character assets organized in your project
@@ -114,4 +121,4 @@ In the SNEngine dialogue system, characters are more than just names - they're t
 - Use appropriate emotional expressions for situations
 - Ensure character interactions feel natural
 
-The character integration system is designed to make it easy for storytellers to create engaging, visually distinct characters that enhance the narrative experience without requiring technical knowledge.
+The character integration system, combined with the Character Creator Window, is designed to make it easy for storytellers to create engaging, visually distinct characters that enhance the narrative experience without requiring technical knowledge.
