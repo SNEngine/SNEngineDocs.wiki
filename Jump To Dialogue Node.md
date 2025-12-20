@@ -51,7 +51,7 @@ The Jump To Dialogue Node is a special node in SNEngine that allows you to trans
 ## Practical Applications
 
 ### Chapter-Based Structure
-- **Chapter End**: Use JumpToDialogueNode at the end of each chapter
+- **Chapter End**: Use Jump To Dialogue Node at the end of each chapter
 - **Next Chapter**: Jump to the next chapter's graph seamlessly
 - **Continuous Reading**: Players continue without menu interruptions
 
@@ -98,7 +98,7 @@ The Jump To Dialogue Node is a special node in SNEngine that allows you to trans
 
 ## When to Use Jump To Dialogue Node vs Exit Node
 
-### Use JumpToDialogueNode When:
+### Use Jump To Dialogue Node When:
 - Transitioning between story chapters
 - Moving to continuation graphs
 - Creating branching story paths
