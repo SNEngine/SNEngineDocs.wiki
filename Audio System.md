@@ -1,8 +1,5 @@
 ## What is the Audio System?
-
-The Audio System in SNEngine is the feature that allows you to play sound effects and music throughout your visual novel. Think of it as your audio director - it controls all the sounds, music, and audio effects that enhance your story and create atmosphere for your players.
-
-## Key Concepts (Simplified)
+## Key Concepts
 
 ### 1. Audio Nodes
 - **Think of them as "sound triggers"**: Each time you want to play a sound or music, you use an audio node.
@@ -21,13 +18,15 @@ The Audio System in SNEngine is the feature that allows you to play sound effect
 
 ## Core Audio Nodes
 
-### PlaySoundNode
+### Play Sound Node
 - **Purpose**: Plays a specific sound effect once
 - **How to use**: 
   1. Drag the node into your visual script
   2. Select the audio clip you want to play
   3. Connect it to your story flow where the sound should happen
 - **What happens**: The selected sound plays immediately when this part of the story runs
+
+![](images/Pasted%20image%2020251220162038.png)
 
 ### Play Music Node
 - **Purpose**: Plays background music for a scene
@@ -37,34 +36,39 @@ The Audio System in SNEngine is the feature that allows you to play sound effect
   3. Often set to loop so it continues playing
 - **What happens**: Music starts playing in the background of your scene
 
-### StopSoundNode
+![](images/Pasted%20image%2020251220162117.png)
+
+### Stop Sound Node
 - **Purpose**: Stops a currently playing sound effect
 - **How to use**:
   1. Place this node where you want to stop audio
   2. Connect it in your script sequence
 - **What happens**: Any currently playing sound effects stop
 
-### StopMusicNode
+### Stop Music Node
 - **Purpose**: Stops currently playing background music
 - **How to use**:
   1. Add when you want music to end
   2. Connect to transition points in your story
 - **What happens**: Background music stops playing
 
-### Set PlaylistM usic Node
+![](images/Pasted%20image%2020251220162158.png)
+### Set Playlist Music Node
 - **Purpose**: Creates a playlist of music that plays in sequence
 - **How to use**:
   1. Add multiple audio clips to the playlist
   2. Music will play through the list automatically
 - **What happens**: Music plays from the playlist, moving to the next track when one ends
 
-### Clear Playlist MusicNode
+![](images/Pasted%20image%2020251220162229.png)
+### Clear Playlist Music Node
 - **Purpose**: Empties the current music playlist
 - **How to use**:
   1. Add when you want to clear the music queue
   2. Useful before setting up new playlists
 - **What happens**: Removes all music from the current playlist
 
+![](images/Pasted%20image%2020251220162258.png)
 ## Audio Effects and Controls
 - **Fade In/Out**: Gradually increase or decrease volume
 - **Balance**: Control left/right speaker balance
@@ -102,16 +106,26 @@ The Audio System in SNEngine is the feature that allows you to play sound effect
 ### Adding Your First Sound Effect
 1. **Prepare an audio file**: Have your sound effect ready (WAV, MP3, or OGG format)
 2. **Add a PlaySoundNode**: Drag it into your visual script
-3. **Assign your audio**: Click on the node and select your sound file
-4. **Connect to story flow**: Link it to where the sound should occur
-5. **Test your scene**: Run the game to hear your sound effect
+
+![](images/Pasted%20image%2020251220162400.png)
+ **Assign your audio**: Click on the node and select your sound file
+
+![](images/Pasted%20image%2020251220162422.png)
+**Connect to story flow**: Link it to where the sound should occur
+
+![](images/Pasted%20image%2020251220162509.png)
+**Test your scene**: Run the game to hear your sound effect
 
 ### Setting Up Background Music
-1. **Choose your music track**: Select an appropriate background track
-2. **Add a PlayMusicNode**: Place it at the beginning of your scene
-3. **Enable looping**: Check the loop option if you want continuous play
-4. **Connect to story flow**: Link it to start your scene
-5. **Add a stop node**: Use StopMusicNode when the scene ends
+**Choose your music track**: Select an appropriate background track
+
+![](images/Pasted%20image%2020251220162702.png)
+**Add a Play Music Node**: Place it at the beginning of your scene
+
+![](images/Pasted%20image%2020251220162730.png)
+**Enable looping**: Check the loop option if you want continuous play
+**Connect to story flow**: Link it to start your scene
+**Add a stop node**: Use StopMusicNode when the scene ends
 
 ### Managing Audio Transitions
 - **Fade between tracks**: Use fade nodes for smooth music transitions
