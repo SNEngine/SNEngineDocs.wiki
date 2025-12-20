@@ -8,8 +8,8 @@ The SNEngine follows a modular architecture with service-oriented design pattern
 
 ### Core Components
 
-- [Architecture Overview](Main/Architecture.md) - High-level overview of the SNEngine architecture
-- [Service System](Main/Services.md) - Documentation on the service container and service management
+- [Architecture Overview](Architecture.md) - High-level overview of the SNEngine architecture
+- [Service System](Services.md) - Documentation on the service container and service management
 - [Node System](Main/Node System.md) - Information about the visual scripting node system
 - [NovelGame Core](Main/Novel Game.md) - Details about the main NovelGame class and singleton pattern
 
