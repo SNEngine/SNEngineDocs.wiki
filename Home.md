@@ -28,7 +28,8 @@ The SNEngine follows a modular architecture with service-oriented design pattern
 - [Character Integration](CharacterIntegration.md) - Bringing characters to life in conversations
 - [Character Creator Window](CharacterCreatorWindow.md) - Using the tool to create and manage characters
 - [Dialogue Manager Window](DialogueManagerWindow.md) - Organizing your story conversations
-- [Background System](Background%20System.md) - Setting the scene for your story
+- [Background System](BackgroundSystem.md) - Setting the scene for your story
+- [Audio System](AudioSystem.md) - Sound and music for your story
 - [Getting Started Guide](GettingStartedDialogue.md) - Step-by-step tutorial for beginners
 
 ## Getting Started
