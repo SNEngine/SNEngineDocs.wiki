@@ -11,7 +11,7 @@ Instead of hardcoding specific names, scores, or other information into your dia
 When the game encounters special codes in your text, TextParser automatically replaces them with real information from your game. Here are the different types:
 
 ### Character Names
-- **Code**: `[Character=playerName]`
+- **Code**: `[Character=characterName]`
 - **What it does**: Replaces this code with the actual name of a character
 - **Example**: If you write "Hello [Character=Alice]!", it might appear as "Hello Alice!" in the game
 
