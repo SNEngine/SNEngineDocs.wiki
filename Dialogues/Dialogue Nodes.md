@@ -2,6 +2,7 @@
 
 Dialogue Nodes are the fundamental elements you use to create conversations in your visual novel. Think of them as individual "speech bubbles" or "lines of dialogue" that you arrange to tell your story.
 
+![](images/Pasted%20image%2020251220154808.png)
 ## Visual Representation
 
 In the visual scripting interface, dialogue nodes appear as boxes that you connect together to form conversations and story sequences. Each box contains:
@@ -13,8 +14,10 @@ In the visual scripting interface, dialogue nodes appear as boxes that you conne
 
 ### Step 1: Adding a Node
 - Right-click in your visual scripting area
-- Select "DialogNode" from the dialogue section
+- Select "Dialog" from the dialogue section
 - A new dialogue box appears in your script
+
+![](images/Pasted%20image%2020251220154926.png)
 
 ### Step 2: Writing the Dialogue
 - Click on the dialogue node to select it
@@ -22,10 +25,14 @@ In the visual scripting interface, dialogue nodes appear as boxes that you conne
 - Type what your character should say in this line
 - The text area supports multiple lines for longer dialogue
 
+![](images/Pasted%20image%2020251220155031.png)
+
 ### Step 3: Assigning a Character
 - In the same inspector panel, you'll see a "Character" field
 - Select the character who should speak this line
 - The character's name will appear in the dialogue window when this node runs
+
+![](images/Pasted%20image%2020251220155054.png)
 
 ## Understanding the Components
 

@@ -1,5 +1,3 @@
-
-
 ## Overview
 NovelGame serves as the main entry point and central hub for the SNEngine visual novel engine. It implements the singleton pattern to provide global access to services and repositories throughout the application. This MonoBehaviour component manages the initialization and lifetime of core engine systems.
 
