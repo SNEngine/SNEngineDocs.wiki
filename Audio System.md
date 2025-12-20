@@ -42,7 +42,7 @@
 - **Purpose**: Stops a currently playing sound effect
 - **How to use**:
   Place this node where you want to stop audio
-  Connect target sound from Create Audio
+  Connect target sound from Create Audio or from Result port from Play Sound Node
 - **What happens**: Any currently playing sound effects stop
 
 ![](images/Pasted%20image%2020251220163119.png)
