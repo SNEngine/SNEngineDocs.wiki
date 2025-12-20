@@ -26,7 +26,8 @@ The SNEngine follows a modular architecture with service-oriented design pattern
 - [Dialogue Nodes](DialogueNodes.md) - The building blocks of conversations  
 - [Dialogue Display](DialogueDisplay.md) - How players see and interact with dialogue
 - [Character Integration](CharacterIntegration.md) - Bringing characters to life in conversations
-- [Character Creator Window](Character%20Creator%20Window.md) - Using the tool to create and manage characters
+- [Character Creator Window](CharacterCreatorWindow.md) - Using the tool to create and manage characters
+- [Dialogue Manager Window](Dialogue%20Manager%20Window.md) - Organizing your story conversations
 - [Getting Started Guide](GettingStartedDialogue.md) - Step-by-step tutorial for beginners
 
 ## Getting Started

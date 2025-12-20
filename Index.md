@@ -8,8 +8,9 @@ Welcome to the comprehensive guide for the SNEngine Dialogue System. This docume
 2. [Dialogue Nodes](DialogueNodes.md) - The building blocks of conversations  
 3. [Dialogue Display](DialogueDisplay.md) - How players see and interact with dialogue
 4. [Character Integration](CharacterIntegration.md) - Bringing characters to life in conversations
-5. [Character Creator Window](Character%20Creator%20Window.md) - Using the tool to create and manage characters
-6. [Getting Started Guide](GettingStartedDialogue.md) - Step-by-step tutorial for beginners
+5. [Character Creator Window](CharacterCreatorWindow.md) - Using the tool to create and manage characters
+6. [Dialogue Manager Window](Dialogue%20Manager%20Window.md) - Organizing your story conversations
+7. [Getting Started Guide](GettingStartedDialogue.md) - Step-by-step tutorial for beginners
 
 ## About This Documentation
 
