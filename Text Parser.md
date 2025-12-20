@@ -41,7 +41,7 @@ This will automatically show the current health value as it changes during gamep
 
 ### Personalized greetings:
 Instead of writing: "Welcome back, Player!"
-You can write: "Welcome back, [Character=Player]!"
+You can write: "Welcome back, [GlobalProperty=PlayerName]!"
 
 This will show the player's custom name instead of a generic term.
 
