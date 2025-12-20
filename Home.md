@@ -4,13 +4,6 @@ Welcome to the SNEngine documentation.
 
 ## Main Architecture
 The SNEngine follows a modular architecture with service-oriented design patterns.
-
-### Core Components
-- [[Architecture|Architecture Overview]]
-- [[Services|Service System]]
-- [[Node System|Node System]]
-- [[Novel Game|NovelGame Core]]
-
 ## Categories
 
 ### [[Architecture|Main]]
