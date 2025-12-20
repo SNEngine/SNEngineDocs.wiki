@@ -13,10 +13,17 @@ Start and Exit Nodes are special nodes in SNEngine that control the beginning an
 - **Graph Specific**: Each dialogue graph can have its own Start Node
 
 ### How to Use the Start Node
-1. **Create the Graph**: When you create a new dialogue graph using the Dialogue Manager![](Pasted%20image%2020251220165850.png)
-2. **Designate Start Point**: Connect your story flow to indicate where this segment begins
-3. **Naming Convention**: Often named "_startDialogue" to identify it as the entry point
-4. **Connection**: Connect your story elements to this node to begin the segment
+
+**Create the Graph**: When you create a new dialogue graph using the Dialogue Manager
+
+![](Pasted%20image%2020251220170143.png)
+
+**Designate Start Point**: Connect your story flow to indicate where this segment begins
+
+![](images/Pasted%20image%2020251220170312.png)
+
+**Naming Convention**: Often named "_startDialogue" to identify it as the entry point
+**Connection**: Connect your story elements to this node to begin the segment
 
 ### Key Features
 - **Segment Entry**: Where the specific story segment begins
@@ -44,6 +51,8 @@ Start and Exit Nodes are special nodes in SNEngine that control the beginning an
 3. **Navigation**: **Always returns players directly to the main menu** (never to other graphs)
 4. **Complete Exit**: Provides a definitive end to the current story experience
 
+![](images/Pasted%20image%2020251220170419.png)
+
 ### Key Features
 - **Definitive Ending**: Marks the complete end of the current story experience
 - **Menu Return**: **Always sends players back to the main menu** (not other graphs)
@@ -56,7 +65,7 @@ Start and Exit Nodes are special nodes in SNEngine that control the beginning an
 - **User Experience**: Provide clear endings that feel complete before menu return
 - **Consistent Behavior**: Always returns to the main menu (not other graphs)
 
-## JumpToDialogueNode (For Graph-to-Graph Transitions)
+## Jump To Dialogue Node (For Graph-to-Graph Transitions)
 
 **Important Note**: If you want to transition from one graph to another (rather than returning to the main menu), use the **JumpToDialogueNode** instead of the Exit Node. The JumpToDialogueNode allows you to:
 - End the current graph
@@ -64,7 +73,7 @@ Start and Exit Nodes are special nodes in SNEngine that control the beginning an
 - Continue the story without returning to the main menu
 
 Use **Exit Node** when you want to end the story and return to the main menu.
-Use **JumpToDialogueNode** when you want to continue the story in a different graph.
+Use **Jump To Dialogue Node** when you want to continue the story in a different graph.
 
 ## How They Work Together
 

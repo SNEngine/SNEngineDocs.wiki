@@ -13,7 +13,7 @@ Welcome to the comprehensive guide for the SNEngine Dialogue System. This docume
 7. [Background System](BackgroundSystem.md) - Setting the scene for your story
 8. [Audio System](AudioSystem.md) - Sound and music for your story
 9. [Start and Exit Nodes](Start%20And%20Exit%20Nodes.md) - Beginning and ending your story
-10. [JumpTo Dialogue Node](JumpTo%20Dialogue%20Node.md) - Transitioning between story graphs
+10. [Jump To Dialogue Node](Jump%20To%20Dialogue%20Node.md) - Transitioning between story graphs
 11. [Getting Started Guide](GettingStartedDialogue.md) - Step-by-step tutorial for beginners
 
 ## About This Documentation

@@ -1,8 +1,8 @@
-## What is the JumpToDialogueNode?
+## What is the Jump To Dialogue Node?
 
 The JumpToDialogueNode is a special node in SNEngine that allows you to transition from one story graph to another while ending the current one. Think of it as a "bridge" between different parts of your story - it works like an Exit Node but instead of returning to the main menu, it seamlessly transfers players to a different story graph.
 
-## How JumpToDialogueNode Differs from Exit Node
+## How Jump To Dialogue Node Differs from Exit Node
 
 ### Exit Node Behavior
 - **Ends current story segment** and returns to the main menu
@@ -35,6 +35,13 @@ The JumpToDialogueNode is a special node in SNEngine that allows you to transiti
 3. **Connect Properly**: Place it at the end of the section where the jump should occur
 4. **Test the Transition**: Verify the jump works as expected
 
+![](images/Pasted%20image%2020251220170557.png)
+
+![](images/Pasted%20image%2020251220170634.png)
+
+![](images/Pasted%20image%2020251220170659.png)
+
+![](images/Pasted%20image%2020251220170735.png)
 ### Best Practices for Jumping
 - **Logical Transitions**: Jump at natural story breaks or chapter endings
 - **Clear Destination**: Ensure the destination graph makes sense for the story flow
@@ -89,7 +96,7 @@ The JumpToDialogueNode is a special node in SNEngine that allows you to transiti
 - **Story Discontinuity**: Ensure story flow makes sense across jumps
 - **Character State**: Consider character positions and states when jumping
 
-## When to Use JumpToDialogueNode vs Exit Node
+## When to Use Jump To Dialogue Node vs Exit Node
 
 ### Use JumpToDialogueNode When:
 - Transitioning between story chapters
@@ -104,4 +111,4 @@ The JumpToDialogueNode is a special node in SNEngine that allows you to transiti
 - Completing independent mini-stories
 - Wanting to interrupt gameplay for menu choices
 
-The JumpToDialogueNode provides a powerful way to create complex, interconnected story experiences while maintaining smooth, professional transitions between different story graphs.
+The Jump To Dialogue Node provides a powerful way to create complex, interconnected story experiences while maintaining smooth, professional transitions between different story graphs.
