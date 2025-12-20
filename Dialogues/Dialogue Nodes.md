@@ -21,14 +21,14 @@ In the visual scripting interface, dialogue nodes appear as boxes that you conne
 
 ### Step 2: Writing the Dialogue
 - Click on the dialogue node to select it
-- In the inspector panel, you'll see a text box
+- In the node body, you'll see a text box
 - Type what your character should say in this line
 - The text area supports multiple lines for longer dialogue
 
 ![](images/Pasted%20image%2020251220155031.png)
 
 ### Step 3: Assigning a Character
-- In the same inspector panel, you'll see a "Character" field
+- In the same inspector panel, you'll see a "Select Character" button
 - Select the character who should speak this line
 - The character's name will appear in the dialogue window when this node runs
 

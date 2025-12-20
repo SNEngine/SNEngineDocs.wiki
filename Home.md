@@ -8,27 +8,28 @@ The SNEngine follows a modular architecture with service-oriented design pattern
 
 ### Core Components
 
-- [[Architecture|Architecture Overview]] - High-level overview of the SNEngine architecture
-- [[Services|Service System]] - Documentation on the service container and service management
-- [[Node System|Node System]] - Information about the visual scripting node system
-- [[Novel Game|NovelGame Core]] - Details about the main NovelGame class and singleton pattern
+- [Architecture Overview](Architecture.md) - High-level overview of the SNEngine architecture
+- [Service System](Services.md) - Documentation on the service container and service management
+- [Node System](Main/Node System.md) - Information about the visual scripting node system
+- [NovelGame Core](Main/Novel Game.md) - Details about the main NovelGame class and singleton pattern
 
 ## Categories
 
-### [[Architecture|Main]]
-- [[Architecture|Architecture Overview]]
-- [[Services|Service System]]
-- [[Node System|Node System]]
-- [[Novel Game|NovelGame Core]]
+### [Main](Main/)
+- Architecture Overview
+- Service System
+- Node System
+- NovelGame Core
 
-### [[Index|Dialogue System]]
-- [[DialogueSystemOverview|Dialogue System Overview]] - Understanding the core concepts
-- [[Dialogue Nodes|Dialogue Nodes]] - The building blocks of conversations  
-- [[Dialogue Display|Dialogue Display]] - How players see and interact with dialogue
-- [[Character Integration|Character Integration]] - Bringing characters to life in conversations
-- [[Character Creator Window|Character Creator Window]] - Using the tool to create and manage characters
-- [[Dialogue Manager Window|Dialogue Manager Window]] - Organizing your story conversations
-- [[Getting Started Dialogue|Getting Started Guide]] - Step-by-step tutorial for beginners
+### [Dialogue System](Index.md)
+- [Dialogue System Overview](DialogueSystemOverview.md) - Understanding the core concepts
+- [Dialogue Nodes](DialogueNodes.md) - The building blocks of conversations  
+- [Dialogue Display](DialogueDisplay.md) - How players see and interact with dialogue
+- [Character Integration](CharacterIntegration.md) - Bringing characters to life in conversations
+- [Character Creator Window](CharacterCreatorWindow.md) - Using the tool to create and manage characters
+- [Dialogue Manager Window](DialogueManagerWindow.md) - Organizing your story conversations
+- [Background System](BackgroundSystem.md) - Setting the scene for your story
+- [Getting Started Guide](GettingStartedDialogue.md) - Step-by-step tutorial for beginners
 
 ## Getting Started
 
