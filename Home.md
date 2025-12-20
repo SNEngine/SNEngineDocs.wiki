@@ -1,4 +1,4 @@
-# SNEngine Documentation (English)
+# SNEngine Documentation
 
 Welcome to the SNEngine documentation. This visual novel engine is built on Unity and provides a comprehensive framework for creating visual novel games.
 
