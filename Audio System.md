@@ -114,18 +114,22 @@
  **Assign your audio**: Click on the node and select your sound file
 
 ![](images/Pasted%20image%2020251220162422.png)
+
 **Connect to story flow**: Link it to where the sound should occur
 
 ![](images/Pasted%20image%2020251220162509.png)
+
 **Test your scene**: Run the game to hear your sound effect
 
 ### Setting Up Background Music
 **Choose your music track**: Select an appropriate background track
 
 ![](images/Pasted%20image%2020251220162702.png)
+
 **Add a Play Music Node**: Place it at the beginning of your scene
 
 ![](images/Pasted%20image%2020251220162730.png)
+
 **Enable looping**: Check the loop option if you want continuous play
 **Connect to story flow**: Link it to start your scene
 **Add a stop node**: Use StopMusicNode when the scene ends
