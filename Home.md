@@ -21,6 +21,13 @@ The SNEngine follows a modular architecture with service-oriented design pattern
 - Node System
 - NovelGame Core
 
+### [Dialogue System](Index.md)
+- [Dialogue System Overview](Dialogue%20Systen.md) - Understanding the core concepts
+- [Dialogue Nodes](Dialogue%20Nodes.md) - The building blocks of conversations  
+- [Dialogue Display](Dialogue%20Display.md) - How players see and interact with dialogue
+- [Character Integration](CharacterIntegration.md) - Bringing characters to life in conversations
+- [Getting Started Guide](Getting%20Started%20Dialogue.md) - Step-by-step tutorial for beginners
+
 ## Getting Started
 
 To get started with SNEngine, familiarize yourself with the architecture overview and then explore the specific components based on your needs.
