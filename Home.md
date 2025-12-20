@@ -23,4 +23,5 @@ The SNEngine follows a modular architecture with service-oriented design pattern
 - [[Audio System]]
 - [[Start And Exit Nodes]]
 - [[Jump To Dialogue Node]]
+- [[Text Parser]]
 - [[Getting Started Dialogue|Getting Started Guide]]

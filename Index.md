@@ -13,4 +13,5 @@ Welcome to the comprehensive guide for the SNEngine Dialogue System.
 8. [[Audio System]]
 9. [[Start And Exit Nodes]]
 10. [[Jump To Dialogue Node]]
-11. [[Getting Started Dialogue|Getting Started Guide]]
+11. [[Text Parser]]
+12. [[Getting Started Dialogue|Getting Started Guide]]
