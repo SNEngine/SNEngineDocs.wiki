@@ -27,10 +27,13 @@ The Background System in SNEngine is the feature that allows you to display and 
   2. Select the background image you want to display.
   3. Connect it to your story flow.
 
+
 **Step 1: Adding the node to the graph**
+
 ![](images/Pasted%20image%2020251220160057.png)
 
 **Step 2: Selecting the background sprite and settings**
+
 ![](images/Pasted%20image%2020251220160145.png)
 
 ![](images/Pasted%20image%2020251220160223.png)
