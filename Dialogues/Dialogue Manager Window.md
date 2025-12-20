@@ -2,7 +2,7 @@
 
 The Dialogue Manager Window is a special tool in SNEngine that provides an organized way to create, manage, and access all the dialogue sequences in your visual novel. Think of it as your story management hub - a central place where you can see all your conversations, create new ones, and organize your narrative flow.
 
-![](Pasted%20image%2020251220152925.png)
+![](/images/Pasted%20image%2020251220152925.png)
 
 ## How to Access the Dialogue Manager
 
