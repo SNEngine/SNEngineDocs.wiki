@@ -4,7 +4,6 @@ The Character Creator Window is a special tool in SNEngine that provides an easy
 
 ![](images/Pasted%20image%2020251220151721.png)
 ## How to Access the Character Creator
-
 1. **Open Unity** with your SNEngine project
 2. **Go to the menu bar** at the top of the Unity interface
 3. **Select SNEngine → Character Creator**
