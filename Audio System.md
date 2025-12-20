@@ -21,9 +21,9 @@
 ### Play Sound Node
 - **Purpose**: Plays a specific sound effect once
 - **How to use**: 
-  1. Drag the node into your visual script
-  2. Select the audio clip you want to play
-  3. Connect it to your story flow where the sound should happen
+  Drag the node into your visual script
+  Select the audio clip you want to play
+  Connect input to resu
 - **What happens**: The selected sound plays immediately when this part of the story runs
 
 ![](images/Pasted%20image%2020251220162038.png)
@@ -31,9 +31,9 @@
 ### Play Music Node
 - **Purpose**: Plays background music for a scene
 - **How to use**:
-  1. Add the node to your script at the start of a scene
-  2. Select the music track you want to play
-  3. Often set to loop so it continues playing
+  Add the node to your script at the start of a scene
+  Select the music track you want to play
+  Often set to loop so it continues playing
 - **What happens**: Music starts playing in the background of your scene
 
 ![](images/Pasted%20image%2020251220162117.png)
@@ -41,31 +41,33 @@
 ### Stop Sound Node
 - **Purpose**: Stops a currently playing sound effect
 - **How to use**:
-  1. Place this node where you want to stop audio
-  2. Connect it in your script sequence
+  Place this node where you want to stop audio
+  Connect target sound from Create Audio
 - **What happens**: Any currently playing sound effects stop
+
+![](images/Pasted%20image%2020251220163119.png)
 
 ### Stop Music Node
 - **Purpose**: Stops currently playing background music
 - **How to use**:
-  1. Add when you want music to end
-  2. Connect to transition points in your story
+  Add when you want music to end
+  Connect to transition points in your story
 - **What happens**: Background music stops playing
 
 ![](images/Pasted%20image%2020251220162158.png)
 ### Set Playlist Music Node
 - **Purpose**: Creates a playlist of music that plays in sequence
 - **How to use**:
-  1. Add multiple audio clips to the playlist
-  2. Music will play through the list automatically
+  Add multiple audio clips to the playlist
+  Music will play through the list automatically
 - **What happens**: Music plays from the playlist, moving to the next track when one ends
 
 ![](images/Pasted%20image%2020251220162229.png)
 ### Clear Playlist Music Node
 - **Purpose**: Empties the current music playlist
 - **How to use**:
-  1. Add when you want to clear the music queue
-  2. Useful before setting up new playlists
+  Add when you want to clear the music queue
+  Useful before setting up new playlists
 - **What happens**: Removes all music from the current playlist
 
 ![](images/Pasted%20image%2020251220162258.png)
