@@ -1,6 +1,6 @@
 ## What is the Jump To Dialogue Node?
 
-The JumpToDialogueNode is a special node in SNEngine that allows you to transition from one story graph to another while ending the current one. Think of it as a "bridge" between different parts of your story - it works like an Exit Node but instead of returning to the main menu, it seamlessly transfers players to a different story graph.
+The Jump To Dialogue Node is a special node in SNEngine that allows you to transition from one story graph to another while ending the current one. Think of it as a "bridge" between different parts of your story - it works like an Exit Node but instead of returning to the main menu, it seamlessly transfers players to a different story graph.
 
 ## How Jump To Dialogue Node Differs from Exit Node
 
