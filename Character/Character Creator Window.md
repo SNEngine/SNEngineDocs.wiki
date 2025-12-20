@@ -2,6 +2,7 @@
 
 The Character Creator Window is a special tool in SNEngine that provides an easy, visual way to create and manage the characters in your visual novel. Think of it as your character design studio - a place where you can build complete character profiles with names, colors, descriptions, and emotional expressions.
 
+![](../images/Pasted%20image%2020251220151721.png)
 ## How to Access the Character Creator
 
 1. **Open Unity** with your SNEngine project

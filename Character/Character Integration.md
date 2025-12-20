@@ -2,8 +2,6 @@
 
 In the SNEngine dialogue system, characters are more than just names - they're the personalities that bring your story to life. Each character has unique attributes that make them distinct and memorable to players. You can create and manage characters using the Character Creator Window.
 
-![[Pasted image 20251220151721.png]]
-
 ## Character Components
 
 ### Character Profiles
