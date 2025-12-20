@@ -10,7 +10,7 @@ Welcome to the comprehensive guide for the SNEngine Dialogue System. This docume
 4. [Character Integration](CharacterIntegration.md) - Bringing characters to life in conversations
 5. [Character Creator Window](CharacterCreatorWindow.md) - Using the tool to create and manage characters
 6. [Dialogue Manager Window](DialogueManagerWindow.md) - Organizing your story conversations
-7. [Background System](BackgroundSystem.md) - Setting the scene for your story
+7. [Background System](Background%20System.md) - Setting the scene for your story
 8. [Getting Started Guide](GettingStartedDialogue.md) - Step-by-step tutorial for beginners
 
 ## About This Documentation
