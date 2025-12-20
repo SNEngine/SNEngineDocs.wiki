@@ -15,7 +15,6 @@ The Character Creator Window has three different ways to work with characters:
 
 ### 1. Create New Mode
 ![](Pasted%20image%2020251220152811.png)
-
 - **Purpose**: Make completely new characters from scratch
 - **Best for**: First-time character creation
 - **How to use**: Fill in character details and build emotions one by one
