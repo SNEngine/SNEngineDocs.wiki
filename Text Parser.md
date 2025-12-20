@@ -15,7 +15,7 @@ When the game encounters special codes in your text, TextParser automatically re
 - **What it does**: Replaces this code with the actual name of a character
 - **Example**: If you write "Hello [Character=Alice]!", it might appear as "Hello Alice!" in the game
 
-### Game Variables
+### Dialogue Graph Variables
 - **Code**: `[Property=variableName]`
 - **What it does**: Replaces this code with values specific to the current situation in your game
 - **Example**: If you write "Your score is [Property=currentScore]", it might appear as "Your score is 150"
