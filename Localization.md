@@ -20,17 +20,6 @@ StreamingAssets/
     └── ...           # Other languages
 ```
 
-## Localization File Types
-
-### UI Translations (ui.yaml)
-Contains translations for all UI elements, buttons, and interface text. These are typically loaded into `UILocalizationText` components.
-
-### Character Translations
-Contains translations for character names, descriptions, and other character-related text.
-
-### Metadata
-Contains language-specific metadata such as language name, author, and version information.
-
 ## Creating Language Templates
 
 SNEngine provides several editor tools to quickly generate language templates:
@@ -58,6 +47,22 @@ SNEngine provides several editor tools to quickly generate language templates:
 - **Usage**: Use this as a base for Russian localization
 
 All template generators use the underlying `GeneratorLanguage.Generate()` method to create properly structured language files in the StreamingAssets folder.
+
+The template generators work by combining two YAML template files:
+- **Base Template**: Keys and values are initially taken from `SNEngine/Resources/Editor/TextTemplates/ui_template.yaml`
+- **Custom Template**: If `SNEngine/Resources/Editor/TextTemplates/custom_ui_template.yaml` exists in the project, its content is merged with the base template
+- This allows developers to customize the default localization keys without modifying the base engine files
+
+## Localization File Types
+
+### UI Translations (ui.yaml)
+Contains translations for all UI elements, buttons, and interface text. These are typically loaded into `UILocalizationText` components.
+
+### Character Translations
+Contains translations for character names, descriptions, and other character-related text.
+
+### Metadata
+Contains language-specific metadata such as language name, author, and version information.
 
 ## Localization Nodes
 
