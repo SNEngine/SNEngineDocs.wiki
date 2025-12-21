@@ -75,7 +75,6 @@
 * [[Audio System]]
 * [[Background System]]
 * [[Debug]]
-* [[Index]]
 * [[Localization]]
 * [[Save System]]
 * [[Text Parser]]
