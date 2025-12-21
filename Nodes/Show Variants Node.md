@@ -10,10 +10,10 @@ The Show Variants Node allows you to present multiple choice options to the play
 - Control UI elements during selection
 
 ## Inputs and Outputs
-- **Variants Input**: Array of string options to present to the player
-- **Hide Characters Input**: Whether to hide character sprites during selection
-- **Hide Dialog Window Input**: Whether to hide the dialogue window during selection
-- **Return Character Visible Input**: Whether to restore character visibility after selection
+- **Variants**: Array of string options to present to the player
+- **Hide Characters**: Whether to hide character sprites during selection
+- **Hide Dialog Window**: Whether to hide the dialogue window during selection
+- **Return Character Visible**: Whether to restore character visibility after selection
 - **Animation Type**: Style of animation for the choice buttons
 - **Selected Index Output**: Returns the index (starting from 0) of the player's selection
 
