@@ -31,6 +31,34 @@ Contains translations for character names, descriptions, and other character-rel
 ### Metadata
 Contains language-specific metadata such as language name, author, and version information.
 
+## Creating Language Templates
+
+SNEngine provides several editor tools to quickly generate language templates:
+
+![](images/Pasted%20image%2020251221110622.png)
+
+### Blank Language Template
+- **Menu Path**: `SNEngine/Language/Generate Blank Language`
+- **Purpose**: Creates a blank language template with no predefined translations
+- **Usage**: Use this when starting a new language from scratch
+
+### English Language Template
+- **Menu Path**: `SNEngine/Language/Generate English Language`
+- **Purpose**: Creates an English language template with default translations and flag
+- **Usage**: Use this as a base for English localization
+
+### German Language Template
+- **Menu Path**: `SNEngine/Language/Generate German Language`
+- **Purpose**: Creates a German language template with default translations and flag
+- **Usage**: Use this as a base for German localization
+
+### Russian Language Template
+- **Menu Path**: `SNEngine/Language/Generate RU Language`
+- **Purpose**: Creates a Russian language template with default translations and flag
+- **Usage**: Use this as a base for Russian localization
+
+All template generators use the underlying `GeneratorLanguage.Generate()` method to create properly structured language files in the StreamingAssets folder.
+
 ## Localization Nodes
 
 ### Get Current Language Node
