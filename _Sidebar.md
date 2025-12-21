@@ -54,7 +54,6 @@
 * [[Examples]]
 
 **System**
-* [[System]]
 * [[JSON]]
 * [[YAML]]
 
