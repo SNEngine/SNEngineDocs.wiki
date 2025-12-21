@@ -1,5 +1,3 @@
-# SNEngine Debug System Documentation
-
 ## Overview
 The SNEngine Debug System provides developers with a color-coded logging mechanism to help identify and troubleshoot issues during development. It extends Unity's built-in debugging capabilities with custom formatting and color coding.
 
