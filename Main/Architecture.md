@@ -27,7 +27,7 @@ SNEngine is a visual novel engine built on Unity that follows a modular architec
 
 ### SharpYaml
 - **Purpose**: YAML parsing and serialization library
-- **Usage**: Used for data storage, configuration, and localization
+- **Usage**: Used for data [[Localization]]
 - **Benefits**: Human-readable format, easy to edit, supports complex data structures
 - **Integration**: Used for language files, game data, and configuration
 

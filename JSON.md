@@ -1,5 +1,3 @@
-# SNEngine JSON Documentation
-
 ## Overview
 JSON (JavaScript Object Notation) is a lightweight data-interchange format used extensively in SNEngine for data storage, configuration, and save systems. It's easy for humans to read and write, and easy for machines to parse and generate.
 
