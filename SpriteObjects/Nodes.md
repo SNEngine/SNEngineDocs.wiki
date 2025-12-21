@@ -1,5 +1,5 @@
 ## Working With Sprite Objects Using Nodes
-You can control Sprite Objects using visual nodes in your game's flow charts. These nodes let you manipulate images without writing code.
+You can control Sprite Objects using visual nodes in your game's flow charts. These nodes let you manipulate 2D images without writing code.
 
 ## Getting a Sprite Object
 - **Get Sprite Object Node**: Gets a ready-to-use Sprite Object from the service
@@ -16,7 +16,7 @@ You can control Sprite Objects using visual nodes in your game's flow charts. Th
 
 ## How to Connect Nodes
 1. Start with Get Sprite Object Node
-2. Connect it to Show Sprite Object Node to display it
+2. Connect it to Show Sprite Object Node to display an image
 3. Add animation nodes to make it move, fade, or change
 4. Optionally use Hide Sprite Object Node to make it disappear
 
