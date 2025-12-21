@@ -1,4 +1,3 @@
-## Session Management and Auto-Save
 The YAML Editor includes robust session management and auto-save features to ensure work is preserved and productivity is maintained.
 
 ## Session Management

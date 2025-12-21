@@ -1,4 +1,3 @@
-## Language Manifest Generation
 The YAML Editor includes automatic language manifest generation to help manage available languages in your SNEngine project.
 
 ## Purpose

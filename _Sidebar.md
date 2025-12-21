@@ -35,6 +35,7 @@
 * [[Language Creation]]
 * [[Manifest Generation]]
 * [[Session Management]]
+* [[APK Editing]]
 
 ---
 
