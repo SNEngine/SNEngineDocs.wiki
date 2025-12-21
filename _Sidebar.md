@@ -24,7 +24,7 @@
 * [[Jump To Dialogue Node]]
 * [[Start And Exit Nodes]]
 
-**SpriteObjects**
+**Sprite Objects**
 * [[Sprite Objects]]
 * [[Component]]
 * [[Service]]
