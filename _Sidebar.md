@@ -25,6 +25,13 @@
 * [[Global Variables Container]]
 * [[Variables]]
 
+**YAML Editor**
+* [[YAML Editor]]
+* [[Interface]]
+* [[Language Creation]]
+* [[Manifest Generation]]
+* [[Session Management]]
+
 ---
 
 * [[Audio System]]
@@ -38,4 +45,4 @@
 * [[Start And Exit Nodes]]
 * [[Text Parser]]
 * [[Videos]]
-* [[YAML Editor]]
+* [[YAML]]
