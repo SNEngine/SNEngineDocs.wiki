@@ -32,5 +32,3 @@ The `LoadAllCustomizable<T>(string vanillaPath)` method:
 - Custom main menu screens
 - Modified settings windows
 - Alternative UI themes
-- Custom character sprites
-- Different background images
