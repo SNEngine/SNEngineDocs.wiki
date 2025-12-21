@@ -24,6 +24,13 @@
 * [[Jump To Dialogue Node]]
 * [[Start And Exit Nodes]]
 
+**SpriteObjects**
+* [[Sprite Objects]]
+* [[Component]]
+* [[Service]]
+* [[Nodes]]
+* [[Animations]]
+
 **Variables**
 * [[Global Variables]]
 * [[Global Variables Container]]
