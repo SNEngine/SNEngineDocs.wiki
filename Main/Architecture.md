@@ -1,4 +1,3 @@
-
 ## Introduction
 SNEngine is a visual novel engine built on Unity that follows a modular architecture with service-oriented design patterns. The engine combines traditional service management with visual scripting capabilities through a node-based system.
 
@@ -23,6 +22,26 @@ SNEngine is a visual novel engine built on Unity that follows a modular architec
 - **UI Components**: Dialogue windows, character sprites, backgrounds
 - **Audio System**: Sound and music management
 - **Animation System**: Visual effects and transitions
+
+## Third-Party Libraries
+
+### SharpYaml
+- **Purpose**: YAML parsing and serialization library
+- **Usage**: Used for data storage, configuration, and localization
+- **Benefits**: Human-readable format, easy to edit, supports complex data structures
+- **Integration**: Used for language files, game data, and configuration
+
+### Newtonsoft.Json
+- **Purpose**: JSON parsing and serialization library
+- **Usage**: Used for data storage, save systems, and configuration
+- **Benefits**: Fast serialization, wide compatibility, supports complex data structures
+- **Integration**: Used for save data, game variables, and configuration files
+
+### UniTask
+- **Purpose**: Advanced asynchronous programming library for Unity
+- **Usage**: Used for non-blocking operations, coroutines, and async programming
+- **Benefits**: Better performance than Unity's coroutines, supports cancellation tokens, memory efficient
+- **Integration**: Used throughout the engine for asynchronous operations, file loading, and network requests
 
 ## Main Architecture Components
 
@@ -105,6 +124,9 @@ SNEngine is a visual novel engine built on Unity that follows a modular architec
 ### Third-Party Libraries
 - XNode for visual scripting
 - DOTween for animations
+- SharpYaml for data serialization
+- Newtonsoft.Json for JSON operations
+- UniTask for asynchronous operations
 - Custom helper libraries
 
 ## Architecture Benefits
