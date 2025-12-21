@@ -1,4 +1,4 @@
-## Compare Integers Nodes
+## Compare Integers Node
 The Compare Numbers Nodes (Integers, Floats, Doubles, Longs) compare two numeric values using various mathematical comparison operations and return the result as a boolean.
 
 ![](images/Pasted%20image%2020251221161240.png)
