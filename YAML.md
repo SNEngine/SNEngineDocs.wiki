@@ -1,5 +1,3 @@
-# SNEngine YAML Documentation
-
 ## What is YAML?
 YAML (YAML Ain't Markup Language) is a human-readable data serialization format. It's commonly used for configuration files and data storage because of its simplicity and readability.
 
@@ -41,7 +39,7 @@ The SNEngine uses YAML files for localization, allowing games to support multipl
 - **Output**: A string containing the YAML representation of the object
 - **Usage**: Use this node when you need to serialize an object to YAML format for storage or transmission
 
-![](Pasted%20image%2020251221105741.png)
+![](images/Pasted%20image%2020251221105741.png)
 ### From YAML Node
 - **Purpose**: Converts a YAML string back to a Unity Object
 - **Input**: A string containing YAML data
