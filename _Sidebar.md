@@ -20,6 +20,10 @@
 * [[Novel Game]]
 * [[Services]]
 
+**Nodes**
+* [[Jump To Dialogue Node]]
+* [[Start And Exit Nodes]]
+
 **Variables**
 * [[Global Variables]]
 * [[Global Variables Container]]
@@ -39,10 +43,8 @@
 * [[Debug]]
 * [[Index]]
 * [[JSON]]
-* [[Jump To Dialogue Node]]
 * [[Localization]]
 * [[Save System]]
-* [[Start And Exit Nodes]]
 * [[Text Parser]]
 * [[Videos]]
 * [[YAML]]
