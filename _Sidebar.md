@@ -7,6 +7,11 @@
 * [[Character Integration]]
 * [[Character System]]
 
+**Customization**
+* [[Customization]]
+* [[Resource Loader]]
+* [[Custom UI]]
+
 **Dialogues**
 * [[Dialogue Display]]
 * [[Dialogue Manager Window]]
@@ -24,12 +29,13 @@
 * [[Jump To Dialogue Node]]
 * [[Start And Exit Nodes]]
 
-**Sprite Objects**
+**SpriteObjects**
 * [[Sprite Objects]]
 * [[Component]]
 * [[Service]]
 * [[Nodes]]
 * [[Animations]]
+* [[Examples]]
 
 **Variables**
 * [[Global Variables]]
