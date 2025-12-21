@@ -1,5 +1,5 @@
 ## Overview
-The Character System is a core component of the SNEngine (Visual Novel Engine) that handles everything related to characters in your visual novel. It allows you to create, display, animate, and manage characters with various emotions and visual effects.
+The Character System is a core component of the SNEngine that handles everything related to characters in your visual novel. It allows you to create, display, animate, and manage characters with various emotions and visual effects.
 
 ## What Characters Are
 Characters are the people, creatures, or entities that appear in your visual novel. Each character can:
