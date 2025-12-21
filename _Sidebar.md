@@ -45,7 +45,7 @@
   * [[Compare Strings]]
   * [[Compare Objects]]
 
-**SpriteObjects**
+**Sprite Objects**
 * [[Sprite Objects]]
 * [[Component]]
 * [[Service]]
@@ -56,6 +56,13 @@
 **System**
 * [[JSON]]
 * [[YAML]]
+* [[Save System]]
+* [[Text Parser]]
+* [[Debug]]
+* [[Audio System]]
+* [[Background System]]
+* [[Localization]]
+* [[Videos]]
 
 **Variables**
 * [[Global Variables]]
@@ -69,13 +76,3 @@
 * [[Manifest Generation]]
 * [[Session Management]]
 * [[APK Editing]]
-
----
-
-* [[Audio System]]
-* [[Background System]]
-* [[Debug]]
-* [[Localization]]
-* [[Save System]]
-* [[Text Parser]]
-* [[Videos]]
