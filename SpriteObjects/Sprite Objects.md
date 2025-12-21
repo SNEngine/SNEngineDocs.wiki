@@ -11,10 +11,6 @@ Instead of regular Unity sprites, Sprite Objects let you:
 - Efficiently manage many images without slowing down your game
 
 ## What Can You Use Them For?
-- Character sprites
-- Background elements
-- UI icons and buttons
-- Visual effects and particles
 - Items and objects
 - Any 2D image that needs animation or interaction
 
