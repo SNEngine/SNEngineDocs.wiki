@@ -27,16 +27,15 @@ Characters can display different emotions by showing different images:
 
 ## Character Nodes (Actions)
 The system uses "nodes" to control characters. Think of nodes as commands that tell characters what to do:
-
 ### Basic Character Actions
 - **Show Character Node**: Makes a character appear on screen with a specific emotion
 
 ![](images/Pasted%20image%2020251221095837.png)
 
 - **Hide Character Node**: Makes a character disappear from screen
+- **Set Flip Character Node**: Flips a character horizontally (left to right or vice versa)
 
 ![](Pasted%20image%2020251221095954.png)
-- **Set Flip Character Node**: Flips a character horizontally (left to right or vice versa)
 
 ![](images/Pasted%20image%2020251221100110.png)
 
