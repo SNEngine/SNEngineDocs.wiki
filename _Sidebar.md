@@ -2,6 +2,11 @@
 
 ---
 
+**Getting Started**
+* [[Install and Setup empty project]]
+
+---
+
 **Character**
 * [[Character Creator Window]]
 * [[Character Integration]]
