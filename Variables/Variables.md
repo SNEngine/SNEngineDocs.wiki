@@ -23,6 +23,9 @@ To create a variable:
 3. Set a name for your variable
 4. Set its initial value in the editor
 
+![](images/Pasted%20image%2020251221144035.png)
+
+![](images/Pasted%20image%2020251221144119.png)
 ## Using Variables in Text
 Variables can be used in text through the text parser using the syntax from [[Text Parser]]
 - `[Property=VariableName]` - for local graph variables
