@@ -36,7 +36,6 @@ The system uses "nodes" to control characters. Think of nodes as commands that t
 - **Hide Character Node**: Makes a character disappear from screen
 
 ![](Pasted%20image%2020251221095954.png)
-
 - **Set Flip Character Node**: Flips a character horizontally (left to right or vice versa)
 
 ![](images/Pasted%20image%2020251221100110.png)
