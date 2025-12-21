@@ -2,11 +2,13 @@
 
 The SNEngine dialogue system is designed to be intuitive for storytellers. You don't need programming knowledge to create engaging conversations and narrative sequences. This guide will walk you through the basics step by step.
 
+**Important Note**: Dialogue display is separate from character display in SNEngine. Creating a dialogue node with a character will only show the character's name and text in the dialogue box. To show characters visually on screen (with emotions, positions, animations), you need to use the Character System. For more information about displaying characters visually, see the [[Character System]] documentation.
+
 ## Your First Dialogue: Step-by-Step
 
 ### Step 1: Create a Character
 1. **In the Unity Project window**, right-click where you want to store your assets
-2. **Select Create → SNEngine → Character Creator
+2. **Select Create → SNEngine → Character Creator**
 3. **Name your character** (e.g., "Alice")
 4. **Set a color** for their name (e.g., blue for Alice)
 5. **Add any description** you want to keep track of
@@ -57,8 +59,8 @@ Each box (node) represents one line of dialogue or narration. You connect them b
 
 ### Scenario 2: Character-to-Character Conversation
 1. **Create two characters** (e.g., "Tom" and "Jerry")
-2. **Add Dialogue Node 1**: Tom speaks ("Hello Jerry!")
-3. **Add Dialogue Node 2**: Jerry responds ("Hi Tom!")
+2. **Add Dialogue Node 1**: Tom speaks ("Hello Tom!")
+3. **Add Dialogue Node 2**: Jerry responds ("Hi Jerry!")
 4. **Connect the nodes** to create conversation flow
 5. **Notice how names appear in different colors**
 
@@ -91,6 +93,11 @@ Each box (node) represents one line of dialogue or narration. You connect them b
 ### Problem: Wrong character speaking
 - **Check**: Did you select the correct character in the node?
 - **Check**: Does your character asset exist and is properly configured?
+
+### Problem: Character not showing visually
+- **Note**: Dialogue nodes only show text in the dialogue box
+- **Solution**: Use Character System nodes to display characters visually on screen
+- **Reference**: See the [[Character System]] documentation for visual character display
 
 ### Problem: Text appears all at once
 - **Note**: This is normal when players click to skip
@@ -129,5 +136,6 @@ Once you're comfortable with basic dialogue:
 - Experiment with different text speeds
 - Combine dialogue with background changes
 - Explore choice systems for branching conversations
+- Integrate visual character display using the Character System
 
 The dialogue system is built to support your creativity as a storyteller, handling all the technical details automatically so you can focus on crafting engaging conversations and narratives.
