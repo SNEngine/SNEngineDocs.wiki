@@ -12,8 +12,8 @@ SNIL (Script Novel Intermediate Language) is a text-based scripting system for c
 - **Reusability**: Functions allow you to reuse common dialogue patterns
 
 ### When to use SNIL vs GUI:
-- Use SNIL for: Main dialogues, complex story flows, team collaboration, version tracking
-- Use GUI for: Quick prototyping, visual debugging, simple interactions
+- Use SNIL for: Quick creation of dialogues with lots of text and conversations, main dialogues, complex story flows, team collaboration, version tracking
+- Use GUI for: Visual debugging, simple interactions, quick prototyping
 
 ## Current Support Status
 
