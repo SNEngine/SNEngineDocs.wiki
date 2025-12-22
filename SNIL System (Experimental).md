@@ -51,7 +51,6 @@ Player says Hi Nagatoro!
 Wait 2 seconds
 Nagatoro says How are you doing today?
 Jump To NextScene
-End
 ```
 
 **Ren'py Example:**
