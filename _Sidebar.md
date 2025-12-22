@@ -58,6 +58,9 @@
 * [[Animations]]
 * [[Examples]]
 
+**Scripting**
+* [[SNIL System (Experimental)]]
+
 **System**
 * [[JSON]]
 * [[YAML]]
