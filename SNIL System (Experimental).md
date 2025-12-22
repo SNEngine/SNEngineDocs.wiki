@@ -92,6 +92,19 @@ Nagatoro says How are you today?
 End
 ```
 
+## Working with Folders
+
+SNIL supports importing entire folders of script files at once. This feature allows you to organize your scripts efficiently:
+
+### Folder Import Feature:
+- Go to `SNEngine/Import SNIL Folder` in the Unity menu
+- Select a folder containing multiple `.snil` files
+- The system will import all scripts in the folder automatically
+- Each script in the folder will be processed individually
+- Cross-references between scripts in the same folder work seamlessly
+
+This is especially useful for organizing related scripts together or for batch importing when you have many interconnected dialogue files.
+
 ## Core Commands
 
 ### Character Dialogue
