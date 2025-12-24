@@ -63,6 +63,7 @@
 * [[List Commands]]
 * [[Show Variants]]
 * [[Functions]]
+* [[Variables in SNIL]]
 * [[The Genealogy of SNIL]]
 
 **System**
@@ -79,7 +80,7 @@
 **Variables**
 * [[Global Variables]]
 * [[Global Variables Container]]
-* [[Variables]]
+* [[Variables in SNIL]]
 
 **YAML Editor**
 * [[YAML Editor]]
