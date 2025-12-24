@@ -1,5 +1,3 @@
-## What are Functions?
-
 Functions in SNIL are reusable blocks of code that you can call multiple times from different places in your dialogue. Think of them as shortcuts that let you repeat common dialogue patterns without writing the same code over and over again.
 
 ## Basic Function Syntax
