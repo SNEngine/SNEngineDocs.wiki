@@ -7,13 +7,15 @@ This document presents the full genealogy of SNIL with explanations and code exa
 
 ## 1. JASS — The Logic Ancestor (Warcraft III)
 
-SNIL inherits strict execution discipline and explicit control flow from JASS.
+SNIL inherits strict execution discipline, explicit control flow, and variable assignment syntax from JASS.
 
 ### JASS Example
 ~~~jass
 function BeachActivity takes nothing returns nothing
+    local integer playerScore = 0
     call ShowUnit(Nagatoro)
     call ClearBackground()
+    set playerScore = 100
 endfunction
 
 call BeachActivity()
@@ -24,16 +26,19 @@ call BeachActivity()
 call beachActivity
 
 function beachActivity
+set playerScore = 0
 Show Nagatoro
 Clear Background
+set playerScore = 100
 end
 ~~~
 
 ### Inherited Concepts
-- Explicit `function / end` blocks  
-- Mandatory `call` keyword  
-- Linear, deterministic execution  
-- Procedural mindset over implicit behavior  
+- Explicit `function / end` blocks
+- Mandatory `call` keyword
+- Variable declaration and assignment with `set` keyword
+- Linear, deterministic execution
+- Procedural mindset over implicit behavior
 
 SNIL preserves this rigidity to ensure predictable gameplay logic.
 
@@ -169,6 +174,7 @@ This replaces traditional `if (condition) {}` syntax with a structure better sui
 |------|-------------|--------|
 | Logic wrapper | `function / end` | JASS |
 | Execution | `call activity` | JASS |
+| Variable assignment | `set variable = value` | JASS |
 | Dialogue | `Character says ...` | Ren'Py |
 | Scene navigation | `Jump To Scene` | Ren'Py |
 | Timing | `Wait 2 seconds` | Ren'Py |
