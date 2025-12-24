@@ -15,7 +15,6 @@ Variants:
 ...
 True:
 [Commands to run if player selects an option]
-End
 False:
 [Commands to run if player doesn't select anything/cancels]
 endif
