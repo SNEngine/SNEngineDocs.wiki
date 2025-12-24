@@ -2,5 +2,6 @@
   "alwaysUpdateLinks": true,
   "useMarkdownLinks": true,
   "newLinkFormat": "shortest",
-  "attachmentFolderPath": "images"
+  "attachmentFolderPath": "images",
+  "promptDelete": false
 }
