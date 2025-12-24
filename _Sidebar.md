@@ -60,6 +60,7 @@
 
 **Scripting**
 * [[SNIL System (Experimental)]]
+* [[List Commands]]
 
 **System**
 * [[JSON]]
