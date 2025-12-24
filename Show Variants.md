@@ -1,5 +1,3 @@
-# If Show Variant in SNIL
-
 ## What is If Show Variant?
 
 If Show Variant is a special command in SNIL that lets you give players choices and run different code based on what they pick. It shows options on screen and then executes different commands depending on whether the player made a choice or not.
