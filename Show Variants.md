@@ -54,4 +54,4 @@ endif
 2. Make sure both "True" and "False" sections lead to a proper ending
 3. Keep option text short but meaningful
 4. Think about what should happen in both cases (when player chooses vs. doesn't choose)
-5. Each section (True/False) needs its own "End" or "Jump To" command to finish properly
+5. Section True/False needs its own "End" or "Jump To" command to finish properly
