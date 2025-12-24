@@ -18,7 +18,6 @@ True:
 End
 False:
 [Commands to run if player doesn't select anything/cancels]
-End
 endif
 ```
 
