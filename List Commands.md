@@ -1,5 +1,4 @@
 This document describes all available commands in the SNIL system and their syntax.
-
 ## List of Commands
 
 ### Clear Background
