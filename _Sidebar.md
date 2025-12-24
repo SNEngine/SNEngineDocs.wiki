@@ -62,6 +62,7 @@
 * [[SNIL System (Experimental)]]
 * [[List Commands
 * [[Show Variants]]
+* [[Functions]]
 
 **System**
 * [[JSON]]
