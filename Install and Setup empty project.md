@@ -21,12 +21,19 @@ This guide will walk you through setting up a new project with SNEngine from scr
 
 Before installing SNEngine, you need to add a define symbol to enable UniTask support:
 
+**Option 1: Manual Setup**
 1. Go to `Edit > Project Settings`
 2. Navigate to the `Player` tab
 3. Expand `Other Settings`
 4. Find the `Scripting Define Symbols` field
 5. Add `UNITASK_DOTWEEN_SUPPORT` to the list
 6. Close the Project Settings window
+
+**Option 2: Using SNEngine_Symbols.exe Utility (Recommended)**
+1. Download the utility from https://github.com/SNEngine/SNEngineUtils
+2. Simply run (double-click) the `SNEngine_Symbols.exe` file - it will automatically configure the required symbols in your Unity project
+3. The utility will prompt you to select your Unity project folder - navigate to and select your project's root folder
+4. The utility will add `UNITASK_DOTWEEN_SUPPORT` to the Scripting Define Symbols field
 
 ![](images/Pasted%20image%2020251221192518.png)
 
