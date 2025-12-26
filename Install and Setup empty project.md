@@ -30,7 +30,7 @@ Before installing SNEngine, you need to add a define symbol to enable UniTask su
 6. Close the Project Settings window
 
 **Option 2: Using SNEngine_Symbols.exe Utility (Recommended)**
-1. Download the utility from https://github.com/SNEngine/SNEngineUtils
+1. Download the utility from https://github.com/SNEngine/SNEngineUtils/releases/
 2. Simply run (double-click) the `SNEngine_Symbols.exe` file - it will automatically configure the required symbols in your Unity project
 3. The utility will prompt you to select your Unity project folder - navigate to and select your project's root folder
 4. The utility will add `UNITASK_DOTWEEN_SUPPORT` to the Scripting Define Symbols field
