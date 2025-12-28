@@ -40,6 +40,7 @@
   * [[If Node]]
   * [[Try-Catch Node]]
   * [[Group Calls Node]]
+  * [[Switch Nodes]]
 * [[Loop Nodes]]
   * [[For Node]]
   * [[For Each Node]]
@@ -89,3 +90,10 @@
 * [[Manifest Generation]]
 * [[Session Management]]
 * [[APK Editing]]
+
+**SNIL Editor**
+* [[SNIL Editor]]
+* [[Interface]]
+* [[Syntax Highlighting]]
+* [[Project Integration]]
+* [[SNIL Session Management]]
