@@ -1,6 +1,6 @@
-# Dictionary Nodes
-
 Dictionary Nodes provide a way to work with key-value pair collections in the SNIL visual scripting system. They allow you to create, modify, and access dictionary data structures within your dialogue graphs.
+
+![](images/Pasted%20image%2020260105152344.png)
 
 ## Overview
 
@@ -34,10 +34,6 @@ The system supports various dictionary types based on key-value combinations:
 - **Examples**:
   - `Set String Int Dictionary Node` - Set integer values in string-keyed dictionary
   - `Set String String Dictionary Node` - Set string values in string-keyed dictionary
-
-## Usage in SNIL
-
-Dictionary nodes can be used in SNIL scripts through the variable system. You can create dictionary variables and manipulate them using the appropriate nodes in your dialogue graphs.
 
 ## Data Structure
 
