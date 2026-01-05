@@ -36,6 +36,7 @@
 * [[Summary Node]]
 * [[Group Node]]
 * [[Show Variants Node]]
+* [[Dictionary Nodes]]
 * [[Node Control Executes]]
   * [[If Node]]
   * [[Try-Catch Node]]
@@ -65,6 +66,7 @@
 * [[Show Variants]]
 * [[Functions]]
 * [[Variables in SNIL]]
+* [[Arithmetic Operations]]
 * [[The Genealogy of SNIL]]
 
 **System**
