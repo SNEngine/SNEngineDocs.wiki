@@ -87,7 +87,6 @@
 
 **YAML Editor**
 * [[Interface YAML Editor]]
-* [[Interface SNIL Editor]]
 * [[Language Creation]]
 * [[Manifest Generation]]
 * [[Session Management]]
