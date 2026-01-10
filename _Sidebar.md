@@ -86,8 +86,8 @@
 * [[Variables in SNIL]]
 
 **YAML Editor**
-* [[YAML Editor]]
-* [[Interface]]
+* [[Interface YAML Editor]]
+* [[Interface SNIL Editor]]
 * [[Language Creation]]
 * [[Manifest Generation]]
 * [[Session Management]]
@@ -95,7 +95,7 @@
 
 **SNIL Editor**
 * [[SNIL Editor]]
-* [[Interface]]
+* [[Interface SNIL Editor]]
 * [[Syntax Highlighting]]
 * [[Project Integration]]
 * [[SNIL Session Management]]
