@@ -30,6 +30,10 @@ Security features are typically enabled during the build process. Specific setti
 - **Be cautious with third-party assets:** Vet third-party assets and plugins for potential security risks before integrating them into your project.
 - **Test thoroughly:** Always test your game thoroughly after enabling security features to ensure that they do not interfere with legitimate gameplay or functionality.
 
+## Digital Signature
+
+SNEngine supports digital signatures in the form of images. This feature allows developers to embed a unique image signature into their game builds, providing an additional layer of authenticity and integrity verification. The presence of this signature can be used to confirm that the game has not been tampered with and originates from a trusted source.
+
 ## Important Notes
 
 - Detailed technical information about the inner workings of the security system is intentionally not disclosed to prevent misuse.
